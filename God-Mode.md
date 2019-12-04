@@ -1,0 +1,2 @@
+# God Mode
+## It isn't actually a true God Mode, because ROBLOX found a way to patch almost every FE God, so i've found a script (thanks to the guy that i can't remember the name) that instantly respawn, it makes you seem with God, you can't technically die as you will appear in the same spot instantly, as you died you'll lose your weapons but i've made a workaround and you get them back.
